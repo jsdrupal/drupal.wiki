@@ -4,4 +4,6 @@
 
 * Will we have a node / npm dependency? If not what complications will this add? What about webpack & bundling?
 
-* When we are providing this Form API in JS, how do we still try to be API first
+* When we are providing this Form API in JS, how do we still try to be API first?
+
+* How do we preserve as much extensibility and modularity as possible? Drupal developers expect to be able to override or customize every aspect of their sites, how much of this expectation can we meet?
