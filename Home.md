@@ -8,6 +8,6 @@ Moving the admin experience to one integrated single page app would be a nice en
 - Create a new Form API that can be used to declare forms and have them rendered in React
 	
 	We don't expect this to be able to do as much as the current Form API can, and will be separate from the current Form API to attempt to side-step any complications from integrating it. See https://github.com/mozilla-services/react-jsonschema-form for inspiration.
-- A library of re-usable components that can be pulled in with Composer
+- A library of re-usable components that can be pulled into Drupal with Composer (that will also bring in React etc)
 	
 	The library could contain more complicated components. For example, the Database Logging page is built with a complex UI where interactions are beyond a set of form components. In this case the entire page would use e.g. the "dblog" component from the library.
