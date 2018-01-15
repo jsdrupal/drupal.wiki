@@ -12,7 +12,7 @@
 
 ## Why didn't you choose Vue? We can add data attributes to our Twig templates to use it
 
-The goal of this initiative isn't to create something that's tightly coupled into the Drupal theming monolith. We're very aligned with the API-first initiative and hope that through this work we can create something which potentially is reusable with other front-end frameworks.
+Many client projects built with Drupal have successfully leveraged this model for many years to build sites with embedded snippets of JavaScript. The goal of this initiative isn't to create something that's tightly coupled into the Drupal theming monolith. We're very aligned with the API-first initiative and hope that through this work we can create something which potentially is reusable with other front-end frameworks.
 
 ## I heard there were patent issues with React
 
