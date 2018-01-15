@@ -7,3 +7,6 @@ https://twitter.com/jsdrupal
 
 ## GitHub
 We love GitHub 🎉 All our organisation's repositories can be found under https://github.com/jsdrupal
+
+## What on earth is ⬅️✌️➡️ ?
+@mrjmd once accidentally made this gesture during an in-person JS code sprint whilst his brain was being indecisive over waving goodbye or making a peace sign "I don't know why I'm waving a peace sign at you...". Peace wave!
