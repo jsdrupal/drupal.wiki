@@ -1,1 +1,6 @@
+- [Evolving JavaScript in Drupal Core](https://github.com/jsdrupal/drupal/wiki)
 - [FAQ About React and Drupal Core](https://github.com/jsdrupal/drupal/wiki/FAQ-about-React-and-Drupal-Core)
+- [Follow the Initiative & Get Involved](https://github.com/jsdrupal/drupal/wiki/Follow-the-Initiative-&-Get-Involved)
+- [Hard Problems & Questions](https://github.com/jsdrupal/drupal/wiki/Hard-Problems-&-Questions)
+- [Active Issues: Modernization-Initiative](https://github.com/jsdrupal/drupal/wiki/Active-Issues:-Modernization-Initiative)
+- [Active Issues: Legacy JavaScript](https://github.com/jsdrupal/drupal/wiki/Active-Issues:-Legacy-JavaScript)
