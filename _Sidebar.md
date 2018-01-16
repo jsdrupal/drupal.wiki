@@ -1,1 +1,1 @@
-- [FAQ About React and Drupal Core[(https://github.com/jsdrupal/drupal/wiki/FAQ-about-React-and-Drupal-Core)
+- [FAQ About React and Drupal Core](https://github.com/jsdrupal/drupal/wiki/FAQ-about-React-and-Drupal-Core)
