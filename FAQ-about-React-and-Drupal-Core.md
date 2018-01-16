@@ -14,6 +14,8 @@
 
 Many client projects built with Drupal have successfully leveraged this model for many years to build sites with embedded snippets of JavaScript. It's also quite possible to build a stand-alone admin theme as a single page app right now (with a limited feature set!). However, the goal of this initiative isn't to create something that's tightly coupled into the Drupal theming monolith. We're very aligned with the API-first initiative and hope that through this work we can create something which is reusable with other front-end frameworks such as Vue or Angular, and pluggable from modules.
 
+The initial research showed that every JS framework can render applications. The hard problems aren't in that area, but rather in areas like: How do you handle forms etc.
+
 ## I heard there were patent issues with React
 
 As of version 16, React is now released under the MIT license.
